@@ -21,7 +21,13 @@ export function HistoryPage({ entries, onClear, onReplay }: HistoryPageProps) {
           </p>
         </div>
         {entries.length > 0 && (
-          <Button variant="outline" size="sm" onClick={onClear}>
+          <Button
+            type="button"
+            variant="outline"
+            size="sm"
+            onClick={onClear}
+            className="border-slate-500 bg-slate-800 text-slate-100 hover:bg-slate-700 hover:text-white"
+          >
             <Trash2 className="h-3.5 w-3.5" />
             Clear History
           </Button>
