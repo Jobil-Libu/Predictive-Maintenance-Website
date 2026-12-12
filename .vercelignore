@@ -1,4 +1,4 @@
-﻿frontend/
+frontend/
 backend/.venv/
 tests/
 .pytest_cache/
