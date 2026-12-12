@@ -1,0 +1,74 @@
+{
+  "Heat Dissipation Failure": {
+    "how_it_arises": "The gap between process and air temperature is small (below about 8.6 K) while the machine runs slowly (below about 1,380 rpm), so heat is not carried away.",
+    "likely_causes": [
+      "Blocked or dirty cooling system",
+      "Low coolant flow or level",
+      "Failing fan",
+      "Very hot working environment"
+    ],
+    "troubleshooting": [
+      "Check coolant level, flow and filters",
+      "Clean vents, fans and heat exchangers",
+      "Check the ambient temperature around the machine",
+      "Compare the readings with a similar healthy machine"
+    ],
+    "prevention": [
+      "Schedule regular cleaning of the cooling system",
+      "Check coolant on a routine",
+      "Set a temperature alarm"
+    ]
+  },
+  "Overstrain Failure": {
+    "how_it_arises": "Tool wear multiplied by torque is above the limit for the machine type (about 11,000 for L, 12,000 for M, 13,000 for H), so a worn tool is carrying too much load.",
+    "likely_causes": [
+      "Heavy load on an already worn tool",
+      "Feed rate or cutting depth set too high",
+      "Tool not suited to the material"
+    ],
+    "troubleshooting": [
+      "Reduce the load or feed rate",
+      "Inspect the tool and replace it if worn",
+      "Check the workpiece and the machine setup"
+    ],
+    "prevention": [
+      "Replace tools earlier on high-torque jobs",
+      "Set load limits for each machine type",
+      "Track tool wear together with torque"
+    ]
+  },
+  "Power Failure": {
+    "how_it_arises": "The mechanical power (torque times rotational speed) is outside the safe band of about 3,500 W to 9,000 W.",
+    "likely_causes": [
+      "Overload or a jammed tool or workpiece (power too high)",
+      "Drive, belt or motor problem (power too low or unstable)",
+      "Unstable electrical supply"
+    ],
+    "troubleshooting": [
+      "Stop the machine safely and check for jams",
+      "Inspect the drive, belt and motor",
+      "Check the electrical supply",
+      "Restart at a lower load and watch the torque and speed"
+    ],
+    "prevention": [
+      "Inspect drives and motors on a schedule",
+      "Monitor load and set torque limits"
+    ]
+  },
+  "Tool Wear Failure": {
+    "how_it_arises": "Tool wear has reached the end-of-life range (about 200 to 240 minutes), where the tool is likely to fail.",
+    "likely_causes": [
+      "Tool at the end of its life",
+      "Replacement overdue"
+    ],
+    "troubleshooting": [
+      "Stop and inspect the tool",
+      "Replace the tool",
+      "Check how fast the wear has grown recently"
+    ],
+    "prevention": [
+      "Replace tools at a fixed wear limit before about 200 minutes",
+      "Keep a tool-life log"
+    ]
+  }
+}

@@ -1,0 +1,882 @@
+[
+  {
+    "raw": {
+      "Type": "M",
+      "Air temperature K": 302.4,
+      "Process temperature K": 310.3,
+      "Rotational speed rpm": 1378.0,
+      "Torque Nm": 54.3,
+      "Tool wear min": 165.0
+    },
+    "prediction": {
+      "status": "Failure Predicted",
+      "failure_type": "Heat Dissipation Failure",
+      "failure_probability": 0.9975905418395996,
+      "type_confidence": 0.8856001904292612
+    },
+    "shap": {
+      "stage1": {
+        "target": "Failure",
+        "top_features": [
+          {
+            "feature": "Air temperature",
+            "value": 302.4,
+            "unit": "K",
+            "impact": 7.311261085788719,
+            "direction": "increases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 1378,
+            "unit": "rpm",
+            "impact": 7.1475365895568395,
+            "direction": "increases"
+          },
+          {
+            "feature": "Process temperature",
+            "value": 310.3,
+            "unit": "K",
+            "impact": 0.9149889294838067,
+            "direction": "increases"
+          }
+        ]
+      },
+      "stage2": {
+        "target": "Heat Dissipation Failure",
+        "top_features": [
+          {
+            "feature": "Air temperature",
+            "value": 302.4,
+            "unit": "K",
+            "impact": 1.6552725339845595,
+            "direction": "increases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 1378,
+            "unit": "rpm",
+            "impact": 1.044015323530184,
+            "direction": "increases"
+          },
+          {
+            "feature": "Tool wear",
+            "value": 165,
+            "unit": "min",
+            "impact": -0.44777494884529206,
+            "direction": "decreases"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "raw": {
+      "Type": "L",
+      "Air temperature K": 303.0,
+      "Process temperature K": 311.2,
+      "Rotational speed rpm": 1341.0,
+      "Torque Nm": 51.0,
+      "Tool wear min": 174.0
+    },
+    "prediction": {
+      "status": "Failure Predicted",
+      "failure_type": "Heat Dissipation Failure",
+      "failure_probability": 0.998975396156311,
+      "type_confidence": 0.8850344645790114
+    },
+    "shap": {
+      "stage1": {
+        "target": "Failure",
+        "top_features": [
+          {
+            "feature": "Air temperature",
+            "value": 303,
+            "unit": "K",
+            "impact": 9.471994751890888,
+            "direction": "increases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 1341,
+            "unit": "rpm",
+            "impact": 8.094582477403746,
+            "direction": "increases"
+          },
+          {
+            "feature": "Tool wear",
+            "value": 174,
+            "unit": "min",
+            "impact": -0.7439907986926846,
+            "direction": "decreases"
+          }
+        ]
+      },
+      "stage2": {
+        "target": "Heat Dissipation Failure",
+        "top_features": [
+          {
+            "feature": "Air temperature",
+            "value": 303,
+            "unit": "K",
+            "impact": 2.355669939055639,
+            "direction": "increases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 1341,
+            "unit": "rpm",
+            "impact": 1.4185045816069344,
+            "direction": "increases"
+          },
+          {
+            "feature": "Process temperature",
+            "value": 311.2,
+            "unit": "K",
+            "impact": -0.8929232772078972,
+            "direction": "decreases"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "raw": {
+      "Type": "H",
+      "Air temperature K": 303.7,
+      "Process temperature K": 311.9,
+      "Rotational speed rpm": 1332.0,
+      "Torque Nm": 52.7,
+      "Tool wear min": 66.0
+    },
+    "prediction": {
+      "status": "Failure Predicted",
+      "failure_type": "Heat Dissipation Failure",
+      "failure_probability": 0.9987266659736633,
+      "type_confidence": 0.9883027956535788
+    },
+    "shap": {
+      "stage1": {
+        "target": "Failure",
+        "top_features": [
+          {
+            "feature": "Air temperature",
+            "value": 303.7,
+            "unit": "K",
+            "impact": 10.383053446853882,
+            "direction": "increases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 1332,
+            "unit": "rpm",
+            "impact": 7.462597431964678,
+            "direction": "increases"
+          },
+          {
+            "feature": "Process temperature",
+            "value": 311.9,
+            "unit": "K",
+            "impact": -1.625237427405409,
+            "direction": "decreases"
+          }
+        ]
+      },
+      "stage2": {
+        "target": "Heat Dissipation Failure",
+        "top_features": [
+          {
+            "feature": "Air temperature",
+            "value": 303.7,
+            "unit": "K",
+            "impact": 3.172800244971854,
+            "direction": "increases"
+          },
+          {
+            "feature": "Tool wear",
+            "value": 66,
+            "unit": "min",
+            "impact": 1.9471315846870638,
+            "direction": "increases"
+          },
+          {
+            "feature": "Process temperature",
+            "value": 311.9,
+            "unit": "K",
+            "impact": -1.5797873365985828,
+            "direction": "decreases"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "raw": {
+      "Type": "L",
+      "Air temperature K": 299.1,
+      "Process temperature K": 310.0,
+      "Rotational speed rpm": 1367.0,
+      "Torque Nm": 56.3,
+      "Tool wear min": 203.0
+    },
+    "prediction": {
+      "status": "Failure Predicted",
+      "failure_type": "Overstrain Failure",
+      "failure_probability": 0.9985778331756592,
+      "type_confidence": 0.9166577139839948
+    },
+    "shap": {
+      "stage1": {
+        "target": "Failure",
+        "top_features": [
+          {
+            "feature": "Tool wear",
+            "value": 203,
+            "unit": "min",
+            "impact": 6.927374431332574,
+            "direction": "increases"
+          },
+          {
+            "feature": "Torque",
+            "value": 56.3,
+            "unit": "Nm",
+            "impact": 5.0651203651487595,
+            "direction": "increases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 1367,
+            "unit": "rpm",
+            "impact": 4.04678557772655,
+            "direction": "increases"
+          }
+        ]
+      },
+      "stage2": {
+        "target": "Overstrain Failure",
+        "top_features": [
+          {
+            "feature": "Air temperature",
+            "value": 299.1,
+            "unit": "K",
+            "impact": 1.2041974951695964,
+            "direction": "increases"
+          },
+          {
+            "feature": "Tool wear",
+            "value": 203,
+            "unit": "min",
+            "impact": 1.183628435910244,
+            "direction": "increases"
+          },
+          {
+            "feature": "Machine type",
+            "value": "L",
+            "unit": "",
+            "impact": 0.4521551767079604,
+            "direction": "increases"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "raw": {
+      "Type": "L",
+      "Air temperature K": 298.9,
+      "Process temperature K": 309.8,
+      "Rotational speed rpm": 1287.0,
+      "Torque Nm": 61.9,
+      "Tool wear min": 216.0
+    },
+    "prediction": {
+      "status": "Failure Predicted",
+      "failure_type": "Overstrain Failure",
+      "failure_probability": 0.9998030066490173,
+      "type_confidence": 0.973381943709992
+    },
+    "shap": {
+      "stage1": {
+        "target": "Failure",
+        "top_features": [
+          {
+            "feature": "Torque",
+            "value": 61.9,
+            "unit": "Nm",
+            "impact": 9.499886977788373,
+            "direction": "increases"
+          },
+          {
+            "feature": "Tool wear",
+            "value": 216,
+            "unit": "min",
+            "impact": 7.920850431467115,
+            "direction": "increases"
+          },
+          {
+            "feature": "Air temperature",
+            "value": 298.9,
+            "unit": "K",
+            "impact": -0.8828433746405062,
+            "direction": "decreases"
+          }
+        ]
+      },
+      "stage2": {
+        "target": "Overstrain Failure",
+        "top_features": [
+          {
+            "feature": "Tool wear",
+            "value": 216,
+            "unit": "min",
+            "impact": 1.4559195289350748,
+            "direction": "increases"
+          },
+          {
+            "feature": "Air temperature",
+            "value": 298.9,
+            "unit": "K",
+            "impact": 1.3321674734023148,
+            "direction": "increases"
+          },
+          {
+            "feature": "Torque",
+            "value": 61.9,
+            "unit": "Nm",
+            "impact": 0.6627326460088431,
+            "direction": "increases"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "raw": {
+      "Type": "L",
+      "Air temperature K": 297.0,
+      "Process temperature K": 308.1,
+      "Rotational speed rpm": 1362.0,
+      "Torque Nm": 52.5,
+      "Tool wear min": 213.0
+    },
+    "prediction": {
+      "status": "Failure Predicted",
+      "failure_type": "Overstrain Failure",
+      "failure_probability": 0.8269285559654236,
+      "type_confidence": 0.8904090077397613
+    },
+    "shap": {
+      "stage1": {
+        "target": "Failure",
+        "top_features": [
+          {
+            "feature": "Tool wear",
+            "value": 213,
+            "unit": "min",
+            "impact": 6.929676336092525,
+            "direction": "increases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 1362,
+            "unit": "rpm",
+            "impact": 3.2506708619932763,
+            "direction": "increases"
+          },
+          {
+            "feature": "Air temperature",
+            "value": 297,
+            "unit": "K",
+            "impact": -1.0385787671551225,
+            "direction": "decreases"
+          }
+        ]
+      },
+      "stage2": {
+        "target": "Overstrain Failure",
+        "top_features": [
+          {
+            "feature": "Air temperature",
+            "value": 297,
+            "unit": "K",
+            "impact": 2.547882266612852,
+            "direction": "increases"
+          },
+          {
+            "feature": "Tool wear",
+            "value": 213,
+            "unit": "min",
+            "impact": 1.3930831228524216,
+            "direction": "increases"
+          },
+          {
+            "feature": "Process temperature",
+            "value": 308.1,
+            "unit": "K",
+            "impact": -1.2056346439498484,
+            "direction": "decreases"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "raw": {
+      "Type": "M",
+      "Air temperature K": 298.9,
+      "Process temperature K": 308.2,
+      "Rotational speed rpm": 1372.0,
+      "Torque Nm": 63.6,
+      "Tool wear min": 30.0
+    },
+    "prediction": {
+      "status": "Failure Predicted",
+      "failure_type": "Power Failure",
+      "failure_probability": 0.9823096394538879,
+      "type_confidence": 0.947159933966169
+    },
+    "shap": {
+      "stage1": {
+        "target": "Failure",
+        "top_features": [
+          {
+            "feature": "Torque",
+            "value": 63.6,
+            "unit": "Nm",
+            "impact": 12.08468093996693,
+            "direction": "increases"
+          },
+          {
+            "feature": "Process temperature",
+            "value": 308.2,
+            "unit": "K",
+            "impact": 1.9167009684300864,
+            "direction": "increases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 1372,
+            "unit": "rpm",
+            "impact": 1.3625569623061164,
+            "direction": "increases"
+          }
+        ]
+      },
+      "stage2": {
+        "target": "Power Failure",
+        "top_features": [
+          {
+            "feature": "Torque",
+            "value": 63.6,
+            "unit": "Nm",
+            "impact": 3.4289983789210954,
+            "direction": "increases"
+          },
+          {
+            "feature": "Tool wear",
+            "value": 30,
+            "unit": "min",
+            "impact": 2.4271793089570277,
+            "direction": "increases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 1372,
+            "unit": "rpm",
+            "impact": -1.8944346306107207,
+            "direction": "decreases"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "raw": {
+      "Type": "L",
+      "Air temperature K": 298.4,
+      "Process temperature K": 308.3,
+      "Rotational speed rpm": 1433.0,
+      "Torque Nm": 62.3,
+      "Tool wear min": 20.0
+    },
+    "prediction": {
+      "status": "Failure Predicted",
+      "failure_type": "Power Failure",
+      "failure_probability": 0.9955234527587891,
+      "type_confidence": 0.9886156098073546
+    },
+    "shap": {
+      "stage1": {
+        "target": "Failure",
+        "top_features": [
+          {
+            "feature": "Torque",
+            "value": 62.3,
+            "unit": "Nm",
+            "impact": 13.280970571831567,
+            "direction": "increases"
+          },
+          {
+            "feature": "Process temperature",
+            "value": 308.3,
+            "unit": "K",
+            "impact": 1.5002066438377368,
+            "direction": "increases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 1433,
+            "unit": "rpm",
+            "impact": 0.8727753978331748,
+            "direction": "increases"
+          }
+        ]
+      },
+      "stage2": {
+        "target": "Power Failure",
+        "top_features": [
+          {
+            "feature": "Torque",
+            "value": 62.3,
+            "unit": "Nm",
+            "impact": 3.064628762066638,
+            "direction": "increases"
+          },
+          {
+            "feature": "Tool wear",
+            "value": 20,
+            "unit": "min",
+            "impact": 2.635538765473212,
+            "direction": "increases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 1433,
+            "unit": "rpm",
+            "impact": -0.835703412404088,
+            "direction": "decreases"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "raw": {
+      "Type": "M",
+      "Air temperature K": 303.6,
+      "Process temperature K": 312.8,
+      "Rotational speed rpm": 2659.0,
+      "Torque Nm": 11.4,
+      "Tool wear min": 26.0
+    },
+    "prediction": {
+      "status": "Failure Predicted",
+      "failure_type": "Power Failure",
+      "failure_probability": 0.8854437470436096,
+      "type_confidence": 0.9999953459770254
+    },
+    "shap": {
+      "stage1": {
+        "target": "Failure",
+        "top_features": [
+          {
+            "feature": "Torque",
+            "value": 11.4,
+            "unit": "Nm",
+            "impact": 10.873392969666748,
+            "direction": "increases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 2659,
+            "unit": "rpm",
+            "impact": 2.35091546659969,
+            "direction": "increases"
+          },
+          {
+            "feature": "Process temperature",
+            "value": 312.8,
+            "unit": "K",
+            "impact": -2.346652995038894,
+            "direction": "decreases"
+          }
+        ]
+      },
+      "stage2": {
+        "target": "Power Failure",
+        "top_features": [
+          {
+            "feature": "Rotational speed",
+            "value": 2659,
+            "unit": "rpm",
+            "impact": 20.443058448601352,
+            "direction": "increases"
+          },
+          {
+            "feature": "Torque",
+            "value": 11.4,
+            "unit": "Nm",
+            "impact": -11.201843159388627,
+            "direction": "decreases"
+          },
+          {
+            "feature": "Tool wear",
+            "value": 26,
+            "unit": "min",
+            "impact": 2.5105230915635017,
+            "direction": "increases"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "raw": {
+      "Type": "H",
+      "Air temperature K": 300.6,
+      "Process temperature K": 309.4,
+      "Rotational speed rpm": 1380.0,
+      "Torque Nm": 47.6,
+      "Tool wear min": 246.0
+    },
+    "prediction": {
+      "status": "Failure Predicted",
+      "failure_type": "Tool Wear Failure",
+      "failure_probability": 0.6008004546165466,
+      "type_confidence": 0.9229966779401081
+    },
+    "shap": {
+      "stage1": {
+        "target": "Failure",
+        "top_features": [
+          {
+            "feature": "Tool wear",
+            "value": 246,
+            "unit": "min",
+            "impact": 9.166566414120025,
+            "direction": "increases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 1380,
+            "unit": "rpm",
+            "impact": 1.2137421680850093,
+            "direction": "increases"
+          },
+          {
+            "feature": "Process temperature",
+            "value": 309.4,
+            "unit": "K",
+            "impact": -0.2840467345473007,
+            "direction": "decreases"
+          }
+        ]
+      },
+      "stage2": {
+        "target": "Tool Wear Failure",
+        "top_features": [
+          {
+            "feature": "Tool wear",
+            "value": 246,
+            "unit": "min",
+            "impact": 2.396345292857252,
+            "direction": "increases"
+          },
+          {
+            "feature": "Torque",
+            "value": 47.6,
+            "unit": "Nm",
+            "impact": 0.907385928926728,
+            "direction": "increases"
+          },
+          {
+            "feature": "Machine type",
+            "value": "H",
+            "unit": "",
+            "impact": 0.8186214167622748,
+            "direction": "increases"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "raw": {
+      "Type": "L",
+      "Air temperature K": 302.0,
+      "Process temperature K": 311.1,
+      "Rotational speed rpm": 1635.0,
+      "Torque Nm": 36.0,
+      "Tool wear min": 23.0
+    },
+    "prediction": {
+      "status": "OK",
+      "failure_type": "No Failure",
+      "failure_probability": 1.912228754008538e-06,
+      "type_confidence": null
+    },
+    "shap": {
+      "stage1": {
+        "target": "Failure",
+        "top_features": [
+          {
+            "feature": "Rotational speed",
+            "value": 1635,
+            "unit": "rpm",
+            "impact": -1.321942618091707,
+            "direction": "decreases"
+          },
+          {
+            "feature": "Tool wear",
+            "value": 23,
+            "unit": "min",
+            "impact": -0.9104457124415785,
+            "direction": "decreases"
+          },
+          {
+            "feature": "Process temperature",
+            "value": 311.1,
+            "unit": "K",
+            "impact": -0.9099755933583947,
+            "direction": "decreases"
+          }
+        ]
+      },
+      "stage2": null
+    }
+  },
+  {
+    "raw": {
+      "Type": "M",
+      "Air temperature K": 298.5,
+      "Process temperature K": 309.6,
+      "Rotational speed rpm": 1364.0,
+      "Torque Nm": 58.7,
+      "Tool wear min": 123.0
+    },
+    "prediction": {
+      "status": "OK",
+      "failure_type": "No Failure",
+      "failure_probability": 0.00017381043289788067,
+      "type_confidence": null
+    },
+    "shap": {
+      "stage1": {
+        "target": "Failure",
+        "top_features": [
+          {
+            "feature": "Air temperature",
+            "value": 298.5,
+            "unit": "K",
+            "impact": -1.9686788840295049,
+            "direction": "decreases"
+          },
+          {
+            "feature": "Torque",
+            "value": 58.7,
+            "unit": "Nm",
+            "impact": 1.9245922968757805,
+            "direction": "increases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 1364,
+            "unit": "rpm",
+            "impact": 1.2952515188422695,
+            "direction": "increases"
+          }
+        ]
+      },
+      "stage2": null
+    }
+  },
+  {
+    "raw": {
+      "Type": "H",
+      "Air temperature K": 297.7,
+      "Process temperature K": 309.3,
+      "Rotational speed rpm": 1400.0,
+      "Torque Nm": 48.9,
+      "Tool wear min": 147.0
+    },
+    "prediction": {
+      "status": "OK",
+      "failure_type": "No Failure",
+      "failure_probability": 1.4940348592062946e-05,
+      "type_confidence": null
+    },
+    "shap": {
+      "stage1": {
+        "target": "Failure",
+        "top_features": [
+          {
+            "feature": "Air temperature",
+            "value": 297.7,
+            "unit": "K",
+            "impact": -1.4914098985434976,
+            "direction": "decreases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 1400,
+            "unit": "rpm",
+            "impact": 1.4345626292715314,
+            "direction": "increases"
+          },
+          {
+            "feature": "Tool wear",
+            "value": 147,
+            "unit": "min",
+            "impact": -0.8868470691842958,
+            "direction": "decreases"
+          }
+        ]
+      },
+      "stage2": null
+    }
+  },
+  {
+    "raw": {
+      "Type": "M",
+      "Air temperature K": 297.3,
+      "Process temperature K": 308.5,
+      "Rotational speed rpm": 1524.0,
+      "Torque Nm": 49.3,
+      "Tool wear min": 176.0
+    },
+    "prediction": {
+      "status": "OK",
+      "failure_type": "No Failure",
+      "failure_probability": 6.945975201233523e-06,
+      "type_confidence": null
+    },
+    "shap": {
+      "stage1": {
+        "target": "Failure",
+        "top_features": [
+          {
+            "feature": "Air temperature",
+            "value": 297.3,
+            "unit": "K",
+            "impact": -1.2175234468726557,
+            "direction": "decreases"
+          },
+          {
+            "feature": "Tool wear",
+            "value": 176,
+            "unit": "min",
+            "impact": -0.9533757280407008,
+            "direction": "decreases"
+          },
+          {
+            "feature": "Process temperature",
+            "value": 308.5,
+            "unit": "K",
+            "impact": 0.8594825224825036,
+            "direction": "increases"
+          }
+        ]
+      },
+      "stage2": null
+    }
+  }
+]

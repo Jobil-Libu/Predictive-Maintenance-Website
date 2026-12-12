@@ -1,0 +1,174 @@
+{
+  "all_rows": {
+    "Air temperature K": {
+      "min": 295.3,
+      "max": 304.5,
+      "mean": 300.00325879875663,
+      "std": 2.000547560650067,
+      "p05": 297.1,
+      "p95": 303.5
+    },
+    "Process temperature K": {
+      "min": 305.7,
+      "max": 313.8,
+      "mean": 310.00403088338516,
+      "std": 1.4836918656496663,
+      "p05": 307.7,
+      "p95": 312.5
+    },
+    "Rotational speed rpm": {
+      "min": 1168.0,
+      "max": 2886.0,
+      "mean": 1538.893211671513,
+      "std": 179.4121706087358,
+      "p05": 1332.0,
+      "p95": 1869.0
+    },
+    "Torque Nm": {
+      "min": 3.8,
+      "max": 76.6,
+      "mean": 39.97899328186102,
+      "std": 9.966804857457536,
+      "p05": 23.46,
+      "p95": 56.1
+    },
+    "Tool wear min": {
+      "min": 0.0,
+      "max": 253.0,
+      "mean": 107.92108693472376,
+      "std": 63.64915152705582,
+      "p05": 9.600000000000023,
+      "p95": 206.0
+    }
+  },
+  "normal_rows": {
+    "Air temperature K": {
+      "min": 295.3,
+      "max": 304.5,
+      "mean": 299.97251892564555,
+      "std": 1.9909653205474325,
+      "p05": 297.1,
+      "p95": 303.5
+    },
+    "Process temperature K": {
+      "min": 305.7,
+      "max": 313.8,
+      "mean": 309.99415119776,
+      "std": 1.486533973113527,
+      "p05": 307.7,
+      "p95": 312.5
+    },
+    "Rotational speed rpm": {
+      "min": 1168.0,
+      "max": 2695.0,
+      "mean": 1540.3548688167582,
+      "std": 167.47184751321853,
+      "p05": 1339.0,
+      "p95": 1863.0
+    },
+    "Torque Nm": {
+      "min": 12.6,
+      "max": 70.0,
+      "mean": 39.62238929793632,
+      "std": 9.468445702819055,
+      "p05": 23.6,
+      "p95": 54.8
+    },
+    "Tool wear min": {
+      "min": 0.0,
+      "max": 246.0,
+      "mean": 106.66908638390542,
+      "std": 62.93614884657095,
+      "p05": 9.0,
+      "p95": 204.0
+    }
+  },
+  "failure_rows": {
+    "Air temperature K": {
+      "min": 295.6,
+      "max": 304.4,
+      "mean": 300.9015151515151,
+      "std": 2.0732257895708743,
+      "p05": 297.2,
+      "p95": 303.5
+    },
+    "Process temperature K": {
+      "min": 306.1,
+      "max": 313.7,
+      "mean": 310.2927272727273,
+      "std": 1.3690039702946468,
+      "p05": 307.9,
+      "p95": 312.255
+    },
+    "Rotational speed rpm": {
+      "min": 1181.0,
+      "max": 2886.0,
+      "mean": 1496.1818181818182,
+      "std": 389.5907801273152,
+      "p05": 1262.45,
+      "p95": 2650.0
+    },
+    "Torque Nm": {
+      "min": 3.8,
+      "max": 76.6,
+      "mean": 50.39939393939394,
+      "std": 16.457728838978635,
+      "p05": 12.045,
+      "p95": 69.4
+    },
+    "Tool wear min": {
+      "min": 0.0,
+      "max": 253.0,
+      "mean": 144.5060606060606,
+      "std": 72.9395487695637,
+      "p05": 13.349999999999998,
+      "p95": 228.0
+    }
+  },
+  "type_share": {
+    "L": 0.6,
+    "M": 0.2999,
+    "H": 0.1001
+  },
+  "temperature_gap_normal": {
+    "mean": 10.021632272114488,
+    "std": 0.9887254648322787
+  },
+  "correlation_normal_rows": {
+    "Air temperature K": {
+      "Air temperature K": 1.0,
+      "Process temperature K": 0.8778,
+      "Rotational speed rpm": 0.0417,
+      "Torque Nm": -0.0352,
+      "Tool wear min": 0.0152
+    },
+    "Process temperature K": {
+      "Air temperature K": 0.8778,
+      "Process temperature K": 1.0,
+      "Rotational speed rpm": 0.0293,
+      "Torque Nm": -0.0247,
+      "Tool wear min": 0.0141
+    },
+    "Rotational speed rpm": {
+      "Air temperature K": 0.0417,
+      "Process temperature K": 0.0293,
+      "Rotational speed rpm": 1.0,
+      "Torque Nm": -0.8888,
+      "Tool wear min": 0.0156
+    },
+    "Torque Nm": {
+      "Air temperature K": -0.0352,
+      "Process temperature K": -0.0247,
+      "Rotational speed rpm": -0.8888,
+      "Torque Nm": 1.0,
+      "Tool wear min": -0.024
+    },
+    "Tool wear min": {
+      "Air temperature K": 0.0152,
+      "Process temperature K": 0.0141,
+      "Rotational speed rpm": 0.0156,
+      "Torque Nm": -0.024,
+      "Tool wear min": 1.0
+    }
+  }
+}

@@ -1,0 +1,1 @@
+The failure probability is compared with a threshold: at or above it the machine is flagged. The type confidence shows how sure the second model is about the failure type. The advice is a suggestion for the operator and does not replace a technician's inspection.

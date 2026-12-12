@@ -1,0 +1,252 @@
+[
+  {
+    "case": "normal",
+    "readings": {
+      "Type": "L",
+      "Air temperature K": 299.0,
+      "Process temperature K": 309.0,
+      "Rotational speed rpm": 1400,
+      "Torque Nm": 68.0,
+      "Tool wear min": 150
+    },
+    "prediction": {
+      "failure_probability": 0.02,
+      "threshold": 0.55,
+      "status": "OK",
+      "failure_type": "No Failure",
+      "type_confidence": null,
+      "second_type": null,
+      "second_confidence": null
+    },
+    "shap": {
+      "stage1": {
+        "target": "Failure",
+        "top_features": [
+          {
+            "feature": "Torque",
+            "value": 68.0,
+            "unit": "Nm",
+            "impact": 1.9,
+            "direction": "increases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 1400,
+            "unit": "rpm",
+            "impact": 0.7,
+            "direction": "increases"
+          },
+          {
+            "feature": "Tool wear",
+            "value": 150,
+            "unit": "min",
+            "impact": -0.2,
+            "direction": "decreases"
+          }
+        ]
+      },
+      "stage2": null
+    },
+    "prompt": "MACHINE READINGS\n- Machine type: L\n- Air temperature: 299.0 K\n- Process temperature: 309.0 K\n- Rotational speed: 1400 rpm\n- Torque: 68.0 Nm\n- Tool wear: 150 min\n\nCALCULATED VALUES (for explanation only)\n- Temperature difference (K): 10.0\n- Mechanical power (W): 9969\n- Tool wear x torque: 10200\n\nMODEL RESULT\n- Stage 1 failure probability: 2% (flag threshold: 55%), status: OK\n- Stage 2: Not run (machine not flagged)\n\nWHAT MOST INFLUENCED THE RESULT\nStage 1:\n- Torque = 68.0 Nm (increases the likelihood of: Failure)\n- Rotational speed = 1400 rpm (increases the likelihood of: Failure)\n- Tool wear = 150 min (decreases the likelihood of: Failure)\nStage 2:\nNot available\n\nBACKGROUND NOTES\nThe failure probability is compared with a threshold: at or above it the machine is flagged. The type confidence shows how sure the second model is about the failure type. The advice is a suggestion for the operator and does not replace a technician's inspection.\nNo failure type to describe.\n\nTASK\nThe machine looks healthy. Say so briefly. Give 3 routine checks as the troubleshooting steps and 2 preventive actions. The likely cause should say that no fault is indicated.\n\nAnswer ONLY with a JSON object with exactly these keys:\n\"summary\": one or two sentences about the status,\n\"likely_cause\": a short paragraph that refers to the actual readings,\n\"troubleshooting_steps\": a list of strings,\n\"preventive_actions\": a list of strings."
+  },
+  {
+    "case": "borderline",
+    "readings": {
+      "Type": "L",
+      "Air temperature K": 299.0,
+      "Process temperature K": 309.0,
+      "Rotational speed rpm": 1400,
+      "Torque Nm": 68.0,
+      "Tool wear min": 150
+    },
+    "prediction": {
+      "failure_probability": 0.51,
+      "threshold": 0.55,
+      "status": "OK",
+      "failure_type": "No Failure",
+      "type_confidence": null,
+      "second_type": null,
+      "second_confidence": null
+    },
+    "shap": {
+      "stage1": {
+        "target": "Failure",
+        "top_features": [
+          {
+            "feature": "Torque",
+            "value": 68.0,
+            "unit": "Nm",
+            "impact": 1.9,
+            "direction": "increases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 1400,
+            "unit": "rpm",
+            "impact": 0.7,
+            "direction": "increases"
+          },
+          {
+            "feature": "Tool wear",
+            "value": 150,
+            "unit": "min",
+            "impact": -0.2,
+            "direction": "decreases"
+          }
+        ]
+      },
+      "stage2": null
+    },
+    "prompt": "MACHINE READINGS\n- Machine type: L\n- Air temperature: 299.0 K\n- Process temperature: 309.0 K\n- Rotational speed: 1400 rpm\n- Torque: 68.0 Nm\n- Tool wear: 150 min\n\nCALCULATED VALUES (for explanation only)\n- Temperature difference (K): 10.0\n- Mechanical power (W): 9969\n- Tool wear x torque: 10200\n\nMODEL RESULT\n- Stage 1 failure probability: 51% (flag threshold: 55%), status: OK\n- Stage 2: Not run (machine not flagged)\n\nWHAT MOST INFLUENCED THE RESULT\nStage 1:\n- Torque = 68.0 Nm (increases the likelihood of: Failure)\n- Rotational speed = 1400 rpm (increases the likelihood of: Failure)\n- Tool wear = 150 min (decreases the likelihood of: Failure)\nStage 2:\nNot available\n\nBACKGROUND NOTES\nThe failure probability is compared with a threshold: at or above it the machine is flagged. The type confidence shows how sure the second model is about the failure type. The advice is a suggestion for the operator and does not replace a technician's inspection.\nNo failure type to describe.\n\nTASK\nThe failure probability is close to the threshold. Say that the machine should be watched and inspected soon, and that the result is not certain. Give 3 to 4 inspection steps and 2 preventive actions.\n\nAnswer ONLY with a JSON object with exactly these keys:\n\"summary\": one or two sentences about the status,\n\"likely_cause\": a short paragraph that refers to the actual readings,\n\"troubleshooting_steps\": a list of strings,\n\"preventive_actions\": a list of strings."
+  },
+  {
+    "case": "failure_high_confidence",
+    "readings": {
+      "Type": "L",
+      "Air temperature K": 299.0,
+      "Process temperature K": 309.0,
+      "Rotational speed rpm": 1400,
+      "Torque Nm": 68.0,
+      "Tool wear min": 150
+    },
+    "prediction": {
+      "failure_probability": 0.91,
+      "threshold": 0.55,
+      "status": "Failure Predicted",
+      "failure_type": "Power Failure",
+      "type_confidence": 0.88,
+      "second_type": "Overstrain Failure",
+      "second_confidence": 0.09
+    },
+    "shap": {
+      "stage1": {
+        "target": "Failure",
+        "top_features": [
+          {
+            "feature": "Torque",
+            "value": 68.0,
+            "unit": "Nm",
+            "impact": 1.9,
+            "direction": "increases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 1400,
+            "unit": "rpm",
+            "impact": 0.7,
+            "direction": "increases"
+          },
+          {
+            "feature": "Tool wear",
+            "value": 150,
+            "unit": "min",
+            "impact": -0.2,
+            "direction": "decreases"
+          }
+        ]
+      },
+      "stage2": {
+        "target": "Power Failure",
+        "top_features": [
+          {
+            "feature": "Torque",
+            "value": 68.0,
+            "unit": "Nm",
+            "impact": 1.4,
+            "direction": "increases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 1400,
+            "unit": "rpm",
+            "impact": 0.5,
+            "direction": "increases"
+          },
+          {
+            "feature": "Air temperature",
+            "value": 299.0,
+            "unit": "K",
+            "impact": -0.1,
+            "direction": "decreases"
+          }
+        ]
+      }
+    },
+    "prompt": "MACHINE READINGS\n- Machine type: L\n- Air temperature: 299.0 K\n- Process temperature: 309.0 K\n- Rotational speed: 1400 rpm\n- Torque: 68.0 Nm\n- Tool wear: 150 min\n\nCALCULATED VALUES (for explanation only)\n- Temperature difference (K): 10.0\n- Mechanical power (W): 9969\n- Tool wear x torque: 10200\n\nMODEL RESULT\n- Stage 1 failure probability: 91% (flag threshold: 55%), status: Failure Predicted\n- Stage 2: Predicted type: Power Failure (confidence 88%); second most likely: Overstrain Failure (9%)\n\nWHAT MOST INFLUENCED THE RESULT\nStage 1:\n- Torque = 68.0 Nm (increases the likelihood of: Failure)\n- Rotational speed = 1400 rpm (increases the likelihood of: Failure)\n- Tool wear = 150 min (decreases the likelihood of: Failure)\nStage 2:\n- Torque = 68.0 Nm (increases the likelihood of: Power Failure)\n- Rotational speed = 1400 rpm (increases the likelihood of: Power Failure)\n- Air temperature = 299.0 K (decreases the likelihood of: Power Failure)\n\nBACKGROUND NOTES\nThe failure probability is compared with a threshold: at or above it the machine is flagged. The type confidence shows how sure the second model is about the failure type. The advice is a suggestion for the operator and does not replace a technician's inspection.\n\nPower Failure:\n- How it arises: The mechanical power (torque times rotational speed) is outside the safe band of about 3,500 W to 9,000 W.\n- Likely causes: Overload or a jammed tool or workpiece (power too high); Drive, belt or motor problem (power too low or unstable); Unstable electrical supply\n- Troubleshooting ideas: Stop the machine safely and check for jams; Inspect the drive, belt and motor; Check the electrical supply; Restart at a lower load and watch the torque and speed\n- Prevention ideas: Inspect drives and motors on a schedule; Monitor load and set torque limits\n\n\nTASK\nA failure is predicted and the model is confident about the type. Explain the likely cause using the readings, then give 3 to 5 troubleshooting steps in order and 2 to 4 preventive actions.\n\nAnswer ONLY with a JSON object with exactly these keys:\n\"summary\": one or two sentences about the status,\n\"likely_cause\": a short paragraph that refers to the actual readings,\n\"troubleshooting_steps\": a list of strings,\n\"preventive_actions\": a list of strings."
+  },
+  {
+    "case": "failure_low_confidence",
+    "readings": {
+      "Type": "L",
+      "Air temperature K": 299.0,
+      "Process temperature K": 309.0,
+      "Rotational speed rpm": 1400,
+      "Torque Nm": 68.0,
+      "Tool wear min": 150
+    },
+    "prediction": {
+      "failure_probability": 0.91,
+      "threshold": 0.55,
+      "status": "Failure Predicted",
+      "failure_type": "Power Failure",
+      "type_confidence": 0.5,
+      "second_type": "Overstrain Failure",
+      "second_confidence": 0.4
+    },
+    "shap": {
+      "stage1": {
+        "target": "Failure",
+        "top_features": [
+          {
+            "feature": "Torque",
+            "value": 68.0,
+            "unit": "Nm",
+            "impact": 1.9,
+            "direction": "increases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 1400,
+            "unit": "rpm",
+            "impact": 0.7,
+            "direction": "increases"
+          },
+          {
+            "feature": "Tool wear",
+            "value": 150,
+            "unit": "min",
+            "impact": -0.2,
+            "direction": "decreases"
+          }
+        ]
+      },
+      "stage2": {
+        "target": "Power Failure",
+        "top_features": [
+          {
+            "feature": "Torque",
+            "value": 68.0,
+            "unit": "Nm",
+            "impact": 1.4,
+            "direction": "increases"
+          },
+          {
+            "feature": "Rotational speed",
+            "value": 1400,
+            "unit": "rpm",
+            "impact": 0.5,
+            "direction": "increases"
+          },
+          {
+            "feature": "Air temperature",
+            "value": 299.0,
+            "unit": "K",
+            "impact": -0.1,
+            "direction": "decreases"
+          }
+        ]
+      }
+    },
+    "prompt": "MACHINE READINGS\n- Machine type: L\n- Air temperature: 299.0 K\n- Process temperature: 309.0 K\n- Rotational speed: 1400 rpm\n- Torque: 68.0 Nm\n- Tool wear: 150 min\n\nCALCULATED VALUES (for explanation only)\n- Temperature difference (K): 10.0\n- Mechanical power (W): 9969\n- Tool wear x torque: 10200\n\nMODEL RESULT\n- Stage 1 failure probability: 91% (flag threshold: 55%), status: Failure Predicted\n- Stage 2: Predicted type: Power Failure (confidence 50%); second most likely: Overstrain Failure (40%)\n\nWHAT MOST INFLUENCED THE RESULT\nStage 1:\n- Torque = 68.0 Nm (increases the likelihood of: Failure)\n- Rotational speed = 1400 rpm (increases the likelihood of: Failure)\n- Tool wear = 150 min (decreases the likelihood of: Failure)\nStage 2:\n- Torque = 68.0 Nm (increases the likelihood of: Power Failure)\n- Rotational speed = 1400 rpm (increases the likelihood of: Power Failure)\n- Air temperature = 299.0 K (decreases the likelihood of: Power Failure)\n\nBACKGROUND NOTES\nThe failure probability is compared with a threshold: at or above it the machine is flagged. The type confidence shows how sure the second model is about the failure type. The advice is a suggestion for the operator and does not replace a technician's inspection.\n\nPower Failure:\n- How it arises: The mechanical power (torque times rotational speed) is outside the safe band of about 3,500 W to 9,000 W.\n- Likely causes: Overload or a jammed tool or workpiece (power too high); Drive, belt or motor problem (power too low or unstable); Unstable electrical supply\n- Troubleshooting ideas: Stop the machine safely and check for jams; Inspect the drive, belt and motor; Check the electrical supply; Restart at a lower load and watch the torque and speed\n- Prevention ideas: Inspect drives and motors on a schedule; Monitor load and set torque limits\n\nOverstrain Failure:\n- How it arises: Tool wear multiplied by torque is above the limit for the machine type (about 11,000 for L, 12,000 for M, 13,000 for H), so a worn tool is carrying too much load.\n- Likely causes: Heavy load on an already worn tool; Feed rate or cutting depth set too high; Tool not suited to the material\n- Troubleshooting ideas: Reduce the load or feed rate; Inspect the tool and replace it if worn; Check the workpiece and the machine setup\n- Prevention ideas: Replace tools earlier on high-torque jobs; Set load limits for each machine type; Track tool wear together with torque\n\n\nTASK\nA failure is predicted but the model is NOT sure about the type. Say this clearly, mention the two possible types, and give steps that help tell them apart or that apply to both. Give 3 to 5 steps and 2 to 4 preventive actions.\n\nAnswer ONLY with a JSON object with exactly these keys:\n\"summary\": one or two sentences about the status,\n\"likely_cause\": a short paragraph that refers to the actual readings,\n\"troubleshooting_steps\": a list of strings,\n\"preventive_actions\": a list of strings."
+  }
+]

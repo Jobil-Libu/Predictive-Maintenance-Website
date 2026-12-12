@@ -1,0 +1,217 @@
+{
+  "settings": {
+    "threshold": 0.5395323038101196,
+    "borderline_margin": 0.08,
+    "low_confidence_cutoff": 0.65
+  },
+  "stage1": {
+    "selected_model": "XGBoost",
+    "comparison": [
+      {
+        "Model": "XGBoost",
+        "CV PR-AUC": 0.8426,
+        "Precision": 0.7206,
+        "Recall": 0.7424,
+        "F1 Score": 0.7313,
+        "ROC-AUC": 0.9846,
+        "Test PR-AUC": 0.8046
+      },
+      {
+        "Model": "Random Forest",
+        "CV PR-AUC": 0.8152,
+        "Precision": 0.9412,
+        "Recall": 0.4848,
+        "F1 Score": 0.64,
+        "ROC-AUC": 0.986,
+        "Test PR-AUC": 0.8079
+      },
+      {
+        "Model": "Decision Tree",
+        "CV PR-AUC": 0.6245,
+        "Precision": 0.5604,
+        "Recall": 0.7727,
+        "F1 Score": 0.6497,
+        "ROC-AUC": 0.8802,
+        "Test PR-AUC": 0.6179
+      },
+      {
+        "Model": "Logistic Regression",
+        "CV PR-AUC": 0.4739,
+        "Precision": 0.1266,
+        "Recall": 0.7576,
+        "F1 Score": 0.2169,
+        "ROC-AUC": 0.8821,
+        "Test PR-AUC": 0.2895
+      }
+    ],
+    "tuned_threshold_test": {
+      "precision": 0.7164179104477612,
+      "recall": 0.7272727272727273,
+      "f1": 0.7218045112781954,
+      "roc_auc": 0.984644265359662,
+      "pr_auc": 0.8046046118129845
+    },
+    "confusion_matrix": {
+      "labels": [
+        "No Failure",
+        "Failure"
+      ],
+      "matrix": [
+        [
+          1910,
+          19
+        ],
+        [
+          18,
+          48
+        ]
+      ]
+    }
+  },
+  "stage2": {
+    "selected_model": "Logistic Regression",
+    "comparison": [
+      {
+        "Model": "XGBoost",
+        "CV Macro-F1": 0.9224,
+        "CV Std": 0.0341,
+        "Test Accuracy": 0.9697,
+        "Test Macro-F1": 0.954,
+        "Recall - Heat Dissipation": 1.0,
+        "Recall - Overstrain": 1.0,
+        "Recall - Power": 1.0,
+        "Recall - Tool Wear": 0.7778
+      },
+      {
+        "Model": "Logistic Regression",
+        "CV Macro-F1": 0.9086,
+        "CV Std": 0.05,
+        "Test Accuracy": 0.9394,
+        "Test Macro-F1": 0.9219,
+        "Recall - Heat Dissipation": 0.9545,
+        "Recall - Overstrain": 1.0,
+        "Recall - Power": 0.9474,
+        "Recall - Tool Wear": 0.7778
+      },
+      {
+        "Model": "Random Forest",
+        "CV Macro-F1": 0.8976,
+        "CV Std": 0.0266,
+        "Test Accuracy": 0.9545,
+        "Test Macro-F1": 0.95,
+        "Recall - Heat Dissipation": 1.0,
+        "Recall - Overstrain": 1.0,
+        "Recall - Power": 0.8947,
+        "Recall - Tool Wear": 0.8889
+      },
+      {
+        "Model": "Decision Tree",
+        "CV Macro-F1": 0.8819,
+        "CV Std": 0.0524,
+        "Test Accuracy": 0.9242,
+        "Test Macro-F1": 0.9151,
+        "Recall - Heat Dissipation": 1.0,
+        "Recall - Overstrain": 0.9375,
+        "Recall - Power": 0.8421,
+        "Recall - Tool Wear": 0.8889
+      }
+    ]
+  },
+  "end_to_end": {
+    "labels": [
+      "No Failure",
+      "Heat Dissipation Failure",
+      "Overstrain Failure",
+      "Power Failure",
+      "Tool Wear Failure"
+    ],
+    "confusion_matrix": [
+      [
+        1910,
+        7,
+        1,
+        8,
+        3
+      ],
+      [
+        1,
+        20,
+        0,
+        0,
+        1
+      ],
+      [
+        5,
+        0,
+        11,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        1,
+        13,
+        0
+      ],
+      [
+        7,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "per_class": {
+      "No Failure": {
+        "precision": 0.9906639004149378,
+        "recall": 0.9901503369621566,
+        "f1-score": 0.9904070521130413,
+        "support": 1929.0
+      },
+      "Heat Dissipation Failure": {
+        "precision": 0.7407407407407407,
+        "recall": 0.9090909090909091,
+        "f1-score": 0.8163265306122449,
+        "support": 22.0
+      },
+      "Overstrain Failure": {
+        "precision": 0.7857142857142857,
+        "recall": 0.6875,
+        "f1-score": 0.7333333333333333,
+        "support": 16.0
+      },
+      "Power Failure": {
+        "precision": 0.6190476190476191,
+        "recall": 0.6842105263157895,
+        "f1-score": 0.65,
+        "support": 19.0
+      },
+      "Tool Wear Failure": {
+        "precision": 0.2,
+        "recall": 0.1111111111111111,
+        "f1-score": 0.14285714285714285,
+        "support": 9.0
+      },
+      "accuracy": 0.9799498746867168,
+      "macro avg": {
+        "precision": 0.6672333091835168,
+        "recall": 0.6764125766959933,
+        "f1-score": 0.6665848117831524,
+        "support": 1995.0
+      },
+      "weighted avg": {
+        "precision": 0.9791580418696967,
+        "recall": 0.9799498746867168,
+        "f1-score": 0.9793601177035457,
+        "support": 1995.0
+      }
+    },
+    "real_failures": 66,
+    "missed_by_stage1": 18,
+    "false_alarms": 19,
+    "stage2_alone_accuracy": 0.9393939393939394,
+    "stage2_accuracy_on_caught": 0.9375,
+    "correct_type_end_to_end": 0.6818181818181818
+  }
+}

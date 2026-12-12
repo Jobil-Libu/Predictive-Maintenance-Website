@@ -1,0 +1,6 @@
+{
+  "normal": "The machine looks healthy. Say so briefly. Give 3 routine checks as the troubleshooting steps and 2 preventive actions. The likely cause should say that no fault is indicated.",
+  "borderline": "The failure probability is close to the threshold. Say that the machine should be watched and inspected soon, and that the result is not certain. Give 3 to 4 inspection steps and 2 preventive actions.",
+  "failure_high_confidence": "A failure is predicted and the model is confident about the type. Explain the likely cause using the readings, then give 3 to 5 troubleshooting steps in order and 2 to 4 preventive actions.",
+  "failure_low_confidence": "A failure is predicted but the model is NOT sure about the type. Say this clearly, mention the two possible types, and give steps that help tell them apart or that apply to both. Give 3 to 5 steps and 2 to 4 preventive actions."
+}

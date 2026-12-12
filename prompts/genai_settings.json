@@ -1,0 +1,7 @@
+{
+  "model_name": "gemini-3.5-flash",
+  "temperature": 0.2,
+  "max_output_tokens": 2000,
+  "borderline_margin": 0.08,
+  "low_confidence_cutoff": 0.65
+}

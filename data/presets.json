@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Normal",
+    "pipeline_correct": true,
+    "actual_type": "No Failure",
+    "predicted_type": "No Failure",
+    "failure_probability": 6.421018952096347e-07,
+    "values": {
+      "Type": "L",
+      "Air temperature K": 301.6,
+      "Process temperature K": 310.1,
+      "Rotational speed rpm": 1694.0,
+      "Torque Nm": 26.3,
+      "Tool wear min": 14.0
+    }
+  },
+  {
+    "name": "Heat",
+    "pipeline_correct": true,
+    "actual_type": "Heat Dissipation Failure",
+    "predicted_type": "Heat Dissipation Failure",
+    "failure_probability": 0.9998810291290283,
+    "values": {
+      "Type": "L",
+      "Air temperature K": 302.4,
+      "Process temperature K": 310.2,
+      "Rotational speed rpm": 1331.0,
+      "Torque Nm": 45.5,
+      "Tool wear min": 53.0
+    }
+  },
+  {
+    "name": "Power",
+    "pipeline_correct": true,
+    "actual_type": "Power Failure",
+    "predicted_type": "Power Failure",
+    "failure_probability": 0.8854437470436096,
+    "values": {
+      "Type": "M",
+      "Air temperature K": 303.6,
+      "Process temperature K": 312.8,
+      "Rotational speed rpm": 2659.0,
+      "Torque Nm": 11.4,
+      "Tool wear min": 26.0
+    }
+  },
+  {
+    "name": "Overstrain",
+    "pipeline_correct": true,
+    "actual_type": "Overstrain Failure",
+    "predicted_type": "Overstrain Failure",
+    "failure_probability": 0.9995208978652954,
+    "values": {
+      "Type": "L",
+      "Air temperature K": 298.7,
+      "Process temperature K": 309.8,
+      "Rotational speed rpm": 1181.0,
+      "Torque Nm": 65.9,
+      "Tool wear min": 203.0
+    }
+  },
+  {
+    "name": "Tool Wear",
+    "pipeline_correct": true,
+    "actual_type": "Tool Wear Failure",
+    "predicted_type": "Tool Wear Failure",
+    "failure_probability": 0.6008004546165466,
+    "values": {
+      "Type": "H",
+      "Air temperature K": 300.6,
+      "Process temperature K": 309.4,
+      "Rotational speed rpm": 1380.0,
+      "Torque Nm": 47.6,
+      "Tool wear min": 246.0
+    }
+  }
+]
